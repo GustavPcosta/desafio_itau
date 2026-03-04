@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ad5csGv1g3w=",
+  "success": true,
+  "projectFilePath": "E:\\desafio_tecnico_net\\src\\CompraProgramada.Application\\CompraProgramada.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Win10\\.nuget\\packages\\mediatr\\12.1.1\\mediatr.12.1.1.nupkg.sha512",
+    "C:\\Users\\Win10\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\Win10\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\6.0.0\\microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,7 @@
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.csproj.AssemblyReference.cache
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.GeneratedMSBuildEditorConfig.editorconfig
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.AssemblyInfoInputs.cache
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.AssemblyInfo.cs
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.csproj.CoreCompileInputs.cache
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.MvcApplicationPartsAssemblyInfo.cs
+E:\desafio_tecnico_net\src\CompraProgramada.API\obj\Debug\net9.0\CompraProgramada.API.MvcApplicationPartsAssemblyInfo.cache

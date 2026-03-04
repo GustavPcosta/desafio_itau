@@ -1,0 +1,11 @@
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\bin\Debug\net8.0\CompraProgramada.Domain.deps.json
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\bin\Debug\net8.0\CompraProgramada.Domain.dll
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\bin\Debug\net8.0\CompraProgramada.Domain.pdb
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\CompraProgramada.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\CompraProgramada.Domain.AssemblyInfoInputs.cache
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\CompraProgramada.Domain.AssemblyInfo.cs
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\CompraProgramada.Domain.csproj.CoreCompileInputs.cache
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\CompraProgramada.Domain.dll
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\refint\CompraProgramada.Domain.dll
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\CompraProgramada.Domain.pdb
+E:\desafio_tecnico_net\src\CompraProgramada.Domain\obj\Debug\net8.0\ref\CompraProgramada.Domain.dll

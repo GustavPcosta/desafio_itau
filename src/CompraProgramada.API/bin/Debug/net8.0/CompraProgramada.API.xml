@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CompraProgramada.API</name>
+    </assembly>
+    <members>
+        <member name="M:CompraProgramada.API.Controllers.AdminController.CadastrarCesta(CompraProgramada.Application.Commands.Cestas.CadastrarCestaCommand,System.Threading.CancellationToken)">
+            <summary>Cadastra ou altera a cesta Top Five. Dispara rebalanceamento automático se houver cesta anterior.</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.AdminController.ObterCestaAtual(System.Threading.CancellationToken)">
+            <summary>Retorna a cesta ativa com cotações atuais</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.AdminController.HistoricoCestas(System.Threading.CancellationToken)">
+            <summary>Histórico de todas as cestas (ativas e desativadas)</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.AdminController.ObterCustodiaMaster(System.Threading.CancellationToken)">
+            <summary>Consulta custódia master (residuos)</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.ClientesController.Aderir(CompraProgramada.Application.Commands.Clientes.AderirProdutoCommand,System.Threading.CancellationToken)">
+            <summary>Adesão ao produto de compra programada</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.ClientesController.Sair(System.Int64,System.Threading.CancellationToken)">
+            <summary>Saída do produto (mantém posição em custódia)</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.ClientesController.AlterarValorMensal(System.Int64,CompraProgramada.API.Requests.AlterarValorMensalRequest,System.Threading.CancellationToken)">
+            <summary>Altera o valor mensal de aporte</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.ClientesController.ObterCarteira(System.Int64,System.Threading.CancellationToken)">
+            <summary>Consulta a carteira do cliente com cotações atuais e P/L</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.ClientesController.ObterRentabilidade(System.Int64,System.Threading.CancellationToken)">
+            <summary>Rentabilidade detalhada com histórico de aportes e evolução</summary>
+        </member>
+        <member name="M:CompraProgramada.API.Controllers.MotorController.ExecutarCompra(CompraProgramada.API.Controllers.ExecutarCompraRequest,System.Threading.CancellationToken)">
+            <summary>Executa compra programada manualmente (para testes e re-execução)</summary>
+        </member>
+        <member name="T:CompraProgramada.API.Jobs.CompraSchedulerJob">
+            <summary>
+            Background job que roda a cada hora e verifica se é dia de compra programada.
+            </summary>
+        </member>
+    </members>
+</doc>
